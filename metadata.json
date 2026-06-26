@@ -1,0 +1,6 @@
+{
+  "name": "Workspace Chat & Tasks",
+  "description": "An integrated workspace with a real-time team chat and a robust task management board supporting task status, notes, action logs, and history tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..800;1,400..800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, Cambria, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom natural tone system mapping */
+  --color-nat-bg: #FDFBF7;
+  --color-nat-card: #FFFFFF;
+  --color-nat-aside: #F8F6F1;
+  --color-nat-border: #E5E2D8;
+  --color-nat-border-light: #F1EFE9;
+  --color-nat-text: #2D2D2A;
+  --color-nat-text-muted: #8A8576;
+  --color-nat-primary: #5A5A40;
+  --color-nat-primary-hover: #484833;
+  --color-nat-accent-warm: #A68B6D;
+  --color-nat-accent-gold: #C9A66B;
+  --color-nat-accent-green: #7B8A6F;
+  --color-nat-accent-light: #E0DCCF;
+}
+
+/* Custom scrollbar and subtle layout aesthetics */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-nat-border);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-nat-text-muted);
+}
